@@ -1,0 +1,12 @@
+.env
+.env.*
+.git
+.github
+__pycache__/
+*.py[cod]
+tests/
+venv/
+.venv/
+output/
+tmp/
+.playwright-cli/
